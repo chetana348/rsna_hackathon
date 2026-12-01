@@ -14,7 +14,7 @@ Supervised segmentation models often require large annotated datasets. Their per
 
 ## How mass-equilibrium segmentation works
 
-UniSeg examines intensity changes along multiple directions through an image. It gives strong gradients more influence as potential boundaries and estimates a local **center of mass**, or equilibrium point, along each direction. Pixels then propagate and vote on labels through these local relationships. Over successive iterations, groups of pixels converge into candidate regions.
+UniSeg examines intensity changes along multiple directions through an image. It gives strong gradients more influence as potential boundaries and estimates a local **mass equilibrium**, or equilibrium point, along each direction. Pixels then propagate and vote on labels through these local relationships. Over successive iterations, groups of pixels converge into candidate regions.
 
 These relationships are recomputed for each scan. UniSeg uses them to outline regions, while the radiologist supplies the anatomical intent. Heavy can also estimate simple foreground and background intensity statistics from the current image’s scribbles.
 
