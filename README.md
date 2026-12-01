@@ -29,11 +29,13 @@ Light is useful when the initial candidate map gives the radiologist regions the
 
 ## Datasets used
 
-- **Panther PDAC** and **Medical Segmentation Decathlon (MSD) PDAC** for pancreatic MRI and CT examples
-- **Prostate158** and **ProstateX** for prostate MRI examples
+The below datasets are publicly available. No institutional datasets were used in this project. You can just google these names and you will find the respective sources. 
+
+- **Panther PDAC** and **Medical Segmentation Decathlon (MSD) PDAC** for pancreatic organ and cancer MRI and CT examples
+- **Prostate158** and **ProstateX** for prostate MRI cancer and gland examples
 - **CHAOS MRI/CT** for abdominal segmentation examples
 - **ACDC** for cardiac MRI examples
-- **CKD kidney examples**, including polycystic kidney cases
+- **CKD kidney examples**, including polycystic kidney cases (Daniel, A. J et.al)
 
 ## Repository layout
 
